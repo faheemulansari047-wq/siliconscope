@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:23:03.576023+00:00",
-  "item_count": 118,
+  "generated_at": "2026-12-23T17:28:24.384968+00:00",
+  "item_count": 117,
   "items": [
     {
       "id": "52e9cbb176660ef6b5cd",
@@ -12,7 +12,20 @@
       "snippet": "ASML warns new U.S. export curbs could deepen chip shortages TradingView",
       "category": "supply",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:34.026872+00:00",
+      "discovered_at": "2026-12-23T17:27:52.175034+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "18747e715ec69a96f3b5",
+      "title": "Gujarat Unveils Semiconductor Policy 2.0 To Expand Chipmaking - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXRUb056VW5tV3VyX2VKR0dNWF9XUXVLbS03ODNtZkJkZ2dzcnZyWDJyc0VmR2k3WDd0QkFrcHBDay1landmdDV1em9RVk9UcGZabkJCZXNIdTF0OHMtUjVnOVphTlZJTkQ3NVVPWmU2a1R2ZTJWWlkyb1BpOGxmZkNXVlpTY21hSC1HYTZ3cWY5T2J5dmxabUxLNXVnZ1JzaTdZSjk1ZC1hSUNBeUR5V3JRLWZUSjZDMlE?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-21T20:09:05+00:00",
+      "published_ts": 1797883745,
+      "snippet": "Gujarat Unveils Semiconductor Policy 2.0 To Expand Chipmaking TradingView",
+      "category": "launch",
+      "source_type": "manufacturer",
+      "discovered_at": "2026-12-23T17:27:52.174092+00:00",
       "verification": "unverified"
     },
     {
@@ -25,7 +38,7 @@
       "snippet": "Weekly Recap: Navitas plans X-FAB expansion and forecasts revenue above consensus TradingView",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:36.951504+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451923+00:00",
       "verification": "unverified"
     },
     {
@@ -38,7 +51,7 @@
       "snippet": "Can TXN's 300mm Fab Expansion Strategy Further Boost Margins? TradingView",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:36.951559+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452004+00:00",
       "verification": "unverified"
     },
     {
@@ -51,7 +64,7 @@
       "snippet": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory Micron Investor Relations",
       "category": "launch",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:23:01.150052+00:00",
+      "discovered_at": "2026-12-23T17:28:21.675497+00:00",
       "verification": "unverified"
     },
     {
@@ -64,7 +77,7 @@
       "snippet": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas TSMC",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:36.952022+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452757+00:00",
       "verification": "unverified"
     },
     {
@@ -77,7 +90,7 @@
       "snippet": "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027 TradingView",
       "category": "launch",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:35.028025+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234151+00:00",
       "verification": "unverified"
     },
     {
@@ -90,7 +103,7 @@
       "snippet": "Samsung Raises Texas Investment to $133 Billion, Plans Three New Advanced Fabs TradingKey",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:37.998168+00:00",
+      "discovered_at": "2026-12-23T17:27:56.636090+00:00",
       "verification": "unverified"
     },
     {
@@ -103,7 +116,7 @@
       "snippet": "Samsung raises Texas chip investment to $133 billion with three new fabs news.lavx.hu",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:36.952490+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635958+00:00",
       "verification": "unverified"
     },
     {
@@ -116,20 +129,7 @@
       "snippet": "Micron and Apple Expand Partnership with American-made Memory Micron Investor Relations",
       "category": "launch",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:23:01.149998+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "4a1d9c173fc435a8388c",
-      "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck - STMicroelectronics",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFR2QXp0dzhObzJVNDVsMUo4cUZ3QWNrMnN4NjlrclF0U0hXOU5yMElEX3BXTXgyVFBDVU9FZ08wNno2ODVJTlE5anlDSlhBTDVja2RaLUxoN3BjaHJjbDJLMm51LUpid3VaLWlPYVpEQklkUDBsZU9OQkpnbWZCTkM3X2ZsX2NDM3pJVXl5dHZFQkFRRV9kR2FXZGx6NFRHT290YUZyckItTjdrcENSU2VhLWRveFRibXVvT3BEUERzUU05LU5uNFZMWkdTbC0ySmdiaW55OVR2OHRZenhaZW9QYw?oc=5",
-      "source": "STMicroelectronics",
-      "published": "2026-12-16T06:16:49+00:00",
-      "published_ts": 1797401809,
-      "snippet": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck STMicroelectronics",
-      "category": "launch",
-      "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:34.026682+00:00",
+      "discovered_at": "2026-12-23T17:28:21.675417+00:00",
       "verification": "unverified"
     },
     {
@@ -142,7 +142,7 @@
       "snippet": "Navitas Semiconductor (NVTS) Plans Up to $100M Co-Investment in U.S. SiC Capacity TradingView",
       "category": "investment",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:36.951111+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451545+00:00",
       "verification": "unverified"
     },
     {
@@ -155,33 +155,7 @@
       "snippet": "LPDDR6 Memory: Low-Power DRAM for the AI Era Micron",
       "category": "launch",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:23:01.150144+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "2ea06bf6435a71368f2c",
-      "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMTF5NnJPRU9MRUZ3QlJ0SFBxMG5FMDhFcjhGNmNhZTJTWE5falQ2RjFqTlVRVjBaaWRicmd4V3Jha3RpUlFWNXFNdmoxTzZuWFlsUjhzMGlGT3RfOU5Pd2NoMDZIaWNYMlN4ams0cjFESTV4cDVFS2tJYmxVMEJ3bmdyLURrd05TTFFmNUV1dG5FU21tSms2ajlrWXFuR0tVSWIwUXowVU9YOWpGTFlHTDMxZ1VWMVE0V0F2QVdMUzVTNjFUV3RXVTZsVXJpd21oQVFfY19CVFpDdWp4UnJCX214eTJKdjJnektNZXlEUzN6QUx1dGczUkpIcEo1V0llOWxKNzgwQ2RTZVVyQjBBWkMwYjNOYUI5Z1ZGYQ?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-11T02:47:00+00:00",
-      "published_ts": 1796957220,
-      "snippet": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks TradingView",
-      "category": "industry",
-      "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:41.947701+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "0a67eeda3b4cf6dd48a3",
-      "title": "Cross Reference - Littelfuse / IXYS Discontinued Optocouplers and Solid-State Relays Cross Reference to Vishay Alternatives - Vishay",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlFLNU0wR3VaVEJkZ3p3NUd6cktBdlNQYTRDVzJKRFB3bXcwRU5FcXpOZ1cyRUk3ZXgwYzFWNlJsUHNURlFlazFQOTdOVGhmNzdvVG9aVmstRXV0aURlYjhKQWFGRERDTlJTT0VDWkFhbTREb2xmZ09TcmhZSDdwVUFfclE?oc=5",
-      "source": "Vishay",
-      "published": "2026-12-10T08:00:00+00:00",
-      "published_ts": 1796889600,
-      "snippet": "Cross Reference - Littelfuse / IXYS Discontinued Optocouplers and Solid-State Relays Cross Reference to Vishay Alternatives Vishay",
-      "category": "lifecycle",
-      "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:22:57.436993+00:00",
+      "discovered_at": "2026-12-23T17:28:21.675672+00:00",
       "verification": "unverified"
     },
     {
@@ -194,7 +168,7 @@
       "snippet": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge Micron Investor Relations",
       "category": "launch",
       "source_type": "manufacturer",
-      "discovered_at": "2026-12-23T10:23:01.150114+00:00",
+      "discovered_at": "2026-12-23T17:28:21.675592+00:00",
       "verification": "unverified"
     },
     {
@@ -207,7 +181,7 @@
       "snippet": "World Resist Developer Alkaline - Market Analysis, Forecast, Size, Trends and Insights IndexBox",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952384+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453242+00:00",
       "verification": "unverified"
     },
     {
@@ -220,7 +194,7 @@
       "snippet": "Chip players in Singapore ride AI wave to bump up investments in semiconductor ecosystem Singapore Economic Development Board (EDB)",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951697+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452150+00:00",
       "verification": "unverified"
     },
     {
@@ -233,7 +207,20 @@
       "snippet": "DRAM Outlook Divides as Supply Glut Fears Clash With Chipmakers' Shortage Warnings 조선일보",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.027069+00:00",
+      "discovered_at": "2026-12-23T17:27:52.175325+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "52a0dec793d0cd556ef7",
+      "title": "Signify launches Philips wires and cables in India - electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZZOUtLOEhQamlMTWs5N3U0eVBsa1JZMnNpd1E2SzVZZXJHZFBPUmtERlBOUU1rOW9yUko1d3BDMGtuYzk4RGlBNGp0a2Q1OVVNakkxVkx3UmU4SUxMeWJwdklUb2xCUmlRUVdNUnBlYzhkXzdyTE1HOTZRam1EY1VjeUhZZlh4dFUteFFvNEpuMnpUS3d4T0w4dVdrcXRqMmJpOGFfdXloTUo4R0FWQl9FSFpGNG0wVlg4LTM4MVpia0pnRXIwX1BtaXY4d9IB0wFBVV95cUxPNTBfUVJXWkwwaTBkN1lGanBYcl9iWmp0M1NVakNYdGY0VjBWSGQ1anA3XzNMM3oxSkpJcHphS21hanA1NEhKdjR5ekhIZFh5dkwybWluLXRWSGdBSWRIbklqY1ExUEl0NEktTmwyYS1MTHRINV9iZUp1cHhNM0s0WHFnc2FFb1E0MFdtNlJCLXpmYzJBaUxtV19IYkJqWlVNcU1URVk0Y2RmTDAyUWFWOHlhU2I5SmVtVDVEU1ZuUENhVzhZX2g2Y3VXSHI0d21LTEJr?oc=5",
+      "source": "electronics.economictimes.indiatimes.com",
+      "published": "2026-12-23T06:49:46+00:00",
+      "published_ts": 1798008586,
+      "snippet": "Signify launches Philips wires and cables in India electronics.economictimes.indiatimes.com",
+      "category": "launch",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:52.174228+00:00",
       "verification": "unverified"
     },
     {
@@ -246,7 +233,7 @@
       "snippet": "Korea ramps up investment in chips, robotics, AI data centers mkbn.mk.co.kr",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952711+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453704+00:00",
       "verification": "unverified"
     },
     {
@@ -259,7 +246,7 @@
       "snippet": "U.S. and South Korea Ramp Up HBM as China Expands DRAM and NAND; Market Shake-Up May Intensify Next Year 뉴스1",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028527+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234854+00:00",
       "verification": "unverified"
     },
     {
@@ -272,7 +259,7 @@
       "snippet": "U.S. chip export controls reached Japan through years of China curbs qz.com",
       "category": "compliance",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026715+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174803+00:00",
       "verification": "unverified"
     },
     {
@@ -285,7 +272,7 @@
       "snippet": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant to Tesla texasinsider.org",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952682+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453651+00:00",
       "verification": "unverified"
     },
     {
@@ -298,7 +285,7 @@
       "snippet": "[Securities Talk] Samsung Asset Management Launches 'KOSDAQ150 Covered Call Active ETF', Mirae Asset Management Launches 'Global Memory Semiconductor ETF', KB Asset Management Launches 'Korea AI Data Center ETF', and Hanwha Asset Man 뉴스웍스",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028674+00:00",
+      "discovered_at": "2026-12-23T17:27:53.235098+00:00",
       "verification": "unverified"
     },
     {
@@ -311,7 +298,7 @@
       "snippet": "Mirae Asset Global Investments Lists 'TIGER Global Memory Semiconductor TOP 10' ETF as New Listing 아시아경제",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028303+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234455+00:00",
       "verification": "unverified"
     },
     {
@@ -324,7 +311,7 @@
       "snippet": "AI Chip Demand Drives Semiconductor Plant 'Remodeling'… Production Accelerated via LCD, NAND Facilities BigGo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.027975+00:00",
+      "discovered_at": "2026-12-23T17:27:53.233990+00:00",
       "verification": "unverified"
     },
     {
@@ -337,7 +324,7 @@
       "snippet": "Renesas Acquires Facility For Power Semi Production Semiecosystem",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952115+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452803+00:00",
       "verification": "unverified"
     },
     {
@@ -350,7 +337,33 @@
       "snippet": "Samsung and SK hynix chip investment expected to top 120 trillion won Chosunbiz",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952220+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452972+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "08f84dddee79cc2c71f9",
+      "title": "Micron Technology (NasdaqGS:MU) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQem9pQkZkbEhYRFpIaklnemxNdkFuZ3BTeVNnYVV4MUFPdnA4ZXFVOVpOMmRyV1Zkb01peUJqTnVVa0JrM0Z4WVYwX09RNUtiY1Npckx6V1FnWFZMZ3NZU2ZmejZrX01lY09RN241eGxQWDBEcXpQX3VfaV9QdmYxeEN0a2kwd25t?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-21T08:00:00+00:00",
+      "published_ts": 1797840000,
+      "snippet": "Micron Technology (NasdaqGS:MU) Stock Forecast & Analyst Predictions Simply Wall St",
+      "category": "launch",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:53.235201+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "74a9cb43c0392dfdb03f",
+      "title": "Lattice Semiconductor (NasdaqGS:LSCC) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmtoaks5LUJOWDhEa3phV19Kc0ZUb1FhUnU4Z0l5eWQzRjB6MUlIRmF6Q2ZKVzdJTFpCUC1LLXA2OFJvb3I1aEF2RXE4bVNTdmdWVm5laFNTR1pEbEJPUngzd1d2YXVKWmh3cHdmaEFLNXR5UHJOUzdXZHhxUDJHNm13WUdQNjE2aWlmam5URFo?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-21T08:00:00+00:00",
+      "published_ts": 1797840000,
+      "snippet": "Lattice Semiconductor (NasdaqGS:LSCC) Stock Forecast & Analyst Predictions Simply Wall St",
+      "category": "market",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:58.787073+00:00",
       "verification": "unverified"
     },
     {
@@ -363,7 +376,7 @@
       "snippet": "Chip giants Samsung, SK hynix plan 60% investment surge Awaz The Voice",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951180+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451443+00:00",
       "verification": "unverified"
     },
     {
@@ -376,7 +389,7 @@
       "snippet": "Samsung, SK hynix plan USD 90 billion chip investment surge, 60% jump in spending amid memory crunch ANI News",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026129+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173942+00:00",
       "verification": "unverified"
     },
     {
@@ -389,7 +402,7 @@
       "snippet": "Trump presses S. Korea for more investment despite $177 bn chip plans 매일경제",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.027223+00:00",
+      "discovered_at": "2026-12-23T17:27:52.175441+00:00",
       "verification": "unverified"
     },
     {
@@ -402,7 +415,7 @@
       "snippet": "China's Kaifa Technology to Spend 1.85 Billion Yuan on Advanced Packaging Expansion, Targeting 10,000 Wafers/Month for 2.5D BigGo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028066+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234077+00:00",
       "verification": "unverified"
     },
     {
@@ -415,7 +428,7 @@
       "snippet": "Premier Energies (NSEI:PREMIERENE) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053118+00:00",
+      "discovered_at": "2026-12-23T17:27:58.786866+00:00",
       "verification": "unverified"
     },
     {
@@ -428,7 +441,7 @@
       "snippet": "ViTrox Corporation Berhad (KLSE:VITROX) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054284+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788407+00:00",
       "verification": "unverified"
     },
     {
@@ -441,7 +454,7 @@
       "snippet": "Aqueous Cleaning Detergents Market Semiconductor Fab Expansion Lifts Demand Through 2035 IndexBox",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952459+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453372+00:00",
       "verification": "unverified"
     },
     {
@@ -454,7 +467,7 @@
       "snippet": "What Is Micron Technology (MU) Planning With Its $25 Billion New York Investment? Simply Wall St",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028437+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234597+00:00",
       "verification": "unverified"
     },
     {
@@ -467,20 +480,7 @@
       "snippet": "Samsung, SK Hynix, Micron Wage Memory Capacity Expansion War; Yongin Fab Timeline Pulled Forward by Two Years BigGo Finance",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951150+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "57a193eee8a4a7570f6f",
-      "title": "Ashwini Vaishnaw Launches Semicon 2.0 Design Pillar to Boost Indigenous Chipmaking - APAC Media",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEhGM1NVaFd5QTItTjNYeVRTNnFUa1ExTEsyWkMzWi1Hc1U3X0NIeWpYVGFFY1dwWU5xRXIwejlLc1hEVXBYSTc1ZzZfSG5xRWU5YTJMcDVrdW9WYTRDdkhfQ2ZTc2pWZ0FzNGliYklob014dWVBZ2I3TzhzMTZRdXpYNTVITTN5Y3U3ZzI3Q2oxNnlNbXZ5UlVKYnlxTG1YLWFIcUVrOEpxd19nR1J1RlhFWlN4X2ZkdGlV?oc=5",
-      "source": "APAC Media",
-      "published": "2026-12-19T20:13:36+00:00",
-      "published_ts": 1797711216,
-      "snippet": "Ashwini Vaishnaw Launches Semicon 2.0 Design Pillar to Boost Indigenous Chipmaking APAC Media",
-      "category": "launch",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026286+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451394+00:00",
       "verification": "unverified"
     },
     {
@@ -493,7 +493,7 @@
       "snippet": "Micron Posts Seventh Consecutive Quarter of Record Revenue 조선일보",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053319+00:00",
+      "discovered_at": "2026-12-23T17:27:58.786925+00:00",
       "verification": "unverified"
     },
     {
@@ -506,7 +506,7 @@
       "snippet": "India Launches Semicon 2.0 Design Pillar, Unveils 10 Indigenous Chip Designs The Impressive Times",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026458+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174579+00:00",
       "verification": "unverified"
     },
     {
@@ -519,7 +519,7 @@
       "snippet": "Semiconductor Equipment Lead Times Double; Samsung, SK Hynix Plan Early Orders to Secure Supply BigGo Finance",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951927+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452511+00:00",
       "verification": "unverified"
     },
     {
@@ -532,7 +532,7 @@
       "snippet": "Prime Minister Shri Narendra Modi Inaugurates SEMICON India 2026; Unveils India’s Ambitious Roadmap for Transition to Semicon 2.0, with Expanded Support for Design, Manufacturing, Packaging, R&D and Talent Development Press Information Bureau",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.950973+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451080+00:00",
       "verification": "unverified"
     },
     {
@@ -545,7 +545,7 @@
       "snippet": "Samsung Boosts Texas Semiconductor Manufacturing Investment to $133B Thomasnet",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951076+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451290+00:00",
       "verification": "unverified"
     },
     {
@@ -558,7 +558,7 @@
       "snippet": "Micron, Samsung make multibillion-dollar US semiconductor investments Manufacturing Dive",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.025895+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173697+00:00",
       "verification": "unverified"
     },
     {
@@ -571,7 +571,7 @@
       "snippet": "Why Texas is the next big semiconductor manufacturing battleground Electronics360",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997368+00:00",
+      "discovered_at": "2026-12-23T17:27:56.634926+00:00",
       "verification": "unverified"
     },
     {
@@ -584,7 +584,7 @@
       "snippet": "Micron deepens US chipmaking push with $25 billion New York investment ET Telecom",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026235+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174178+00:00",
       "verification": "unverified"
     },
     {
@@ -597,7 +597,7 @@
       "snippet": "Samsung Plans Three More Texas Chip Factories as U.S. Investment Could Hit $133 Billion NewsBreak: Local News & Alerts",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.998396+00:00",
+      "discovered_at": "2026-12-23T17:27:56.636420+00:00",
       "verification": "unverified"
     },
     {
@@ -610,20 +610,20 @@
       "snippet": "US Plans to Require Chipmakers to Disable Restricted AI Processors That Reach China www.techtimes.co.uk",
       "category": "compliance",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026029+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173847+00:00",
       "verification": "unverified"
     },
     {
-      "id": "74a9cb43c0392dfdb03f",
-      "title": "Lattice Semiconductor (NasdaqGS:LSCC) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmtoaks5LUJOWDhEa3phV19Kc0ZUb1FhUnU4Z0l5eWQzRjB6MUlIRmF6Q2ZKVzdJTFpCUC1LLXA2OFJvb3I1aEF2RXE4bVNTdmdWVm5laFNTR1pEbEJPUngzd1d2YXVKWmh3cHdmaEFLNXR5UHJOUzdXZHhxUDJHNm13WUdQNjE2aWlmam5URFo?oc=5",
-      "source": "Simply Wall St",
+      "id": "341e9928d6db9f7cd037",
+      "title": "Semiconductor Manufacturing Equipment Market Size, Share, Latest Trends & Growth Analysis, 2026-2033 - MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRG5JUlAyeWZoWnMxV0J6MUtKdXlwX1RVYjBKRld4VTdDSlVnMTRIalgwcjQzWlZFVDdWaXViVjFYeWxERGZ5WUpOa1o5ZTZZMzNrNlBHMFF6cHdYQmFaOWI1OUpGdlJra3BnUnJwU29yVHdxZGM3T05ZMS1Vc2pVTVY1SmpvVWdlM3U0VEZmMWI4ZmpzOE1iYzV5Q21UcVh5d3RqMEdQckI4Skxm?oc=5",
+      "source": "MarketsandMarkets",
       "published": "2026-12-18T08:00:00+00:00",
       "published_ts": 1797580800,
-      "snippet": "Lattice Semiconductor (NasdaqGS:LSCC) Stock Forecast & Analyst Predictions Simply Wall St",
-      "category": "market",
+      "snippet": "Semiconductor Manufacturing Equipment Market Size, Share, Latest Trends & Growth Analysis, 2026-2033 MarketsandMarkets",
+      "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053378+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451240+00:00",
       "verification": "unverified"
     },
     {
@@ -636,7 +636,7 @@
       "snippet": "Kioxia Holdings (TSE:285A) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053518+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787240+00:00",
       "verification": "unverified"
     },
     {
@@ -649,7 +649,7 @@
       "snippet": "Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053979+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787910+00:00",
       "verification": "unverified"
     },
     {
@@ -662,20 +662,7 @@
       "snippet": "Navitas Semiconductor (NasdaqGM:NVTS) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054055+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "22c50129c5c07dba4300",
-      "title": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2d2bldPYTFWbms3QnlTelRlQmVOV0czd0NHN2ljdzBrbHZIWEplbVV5aDhJM1BGUXBzVlgtQzJNc1puaFRqTmZQT0o3NWlCT1FjUkRsWXRaVlBybTVlbmVyNE1odW1sQWloS09WQkQxbmFpVmF3MXdxNE4zTHBjbndFOA?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-12-18T08:00:00+00:00",
-      "published_ts": 1797580800,
-      "snippet": "Arm Holdings (NasdaqGS:ARM) Stock Forecast & Analyst Predictions Simply Wall St",
-      "category": "market",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054142+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788007+00:00",
       "verification": "unverified"
     },
     {
@@ -688,7 +675,7 @@
       "snippet": "Astera Labs (NasdaqGS:ALAB) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054171+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788193+00:00",
       "verification": "unverified"
     },
     {
@@ -701,7 +688,7 @@
       "snippet": "Samsung Raises Texas Chip Investment to $133 Billion ShiftDelete.Net",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.998216+00:00",
+      "discovered_at": "2026-12-23T17:27:56.636160+00:00",
       "verification": "unverified"
     },
     {
@@ -714,7 +701,7 @@
       "snippet": "Why Is Taiwan Semiconductor Manufacturing (TWSE:2330) Building A $22.6 Billion Texas Fab? Simply Wall St",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952148+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452856+00:00",
       "verification": "unverified"
     },
     {
@@ -727,7 +714,7 @@
       "snippet": "Micron (MU) stock falls 8% despite record Q1 2027 earnings: Wall Street’s 2027 forecasts Beinsure",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053282+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787553+00:00",
       "verification": "unverified"
     },
     {
@@ -740,7 +727,7 @@
       "snippet": "Samsung to Expand US Chip Investment to $133 Billion THE ELEC, Korea Electronics Industry Media",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951216+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451496+00:00",
       "verification": "unverified"
     },
     {
@@ -753,7 +740,7 @@
       "snippet": "Micron Technology (MU.US) saw its Q1 revenue surge 366% year-on-year to a record high of $63.6 billion, with its entire 2027 HBM production capacity already sold out. Moomoo",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028210+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234361+00:00",
       "verification": "unverified"
     },
     {
@@ -766,7 +753,7 @@
       "snippet": "Micron Projects $1 Trillion DRAM and NAND Market in 2026 TOKENPOST",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.027664+00:00",
+      "discovered_at": "2026-12-23T17:27:53.233599+00:00",
       "verification": "unverified"
     },
     {
@@ -779,7 +766,7 @@
       "snippet": "Micron Plans $25B Advanced Packaging Facility for HBM in New York HPCwire",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.027861+00:00",
+      "discovered_at": "2026-12-23T17:27:53.233856+00:00",
       "verification": "unverified"
     },
     {
@@ -792,7 +779,7 @@
       "snippet": "Samsung to build three more Texas fabs for 2nm chips, raising investment to as much as $133 billion TechSpot",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951363+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451719+00:00",
       "verification": "unverified"
     },
     {
@@ -805,20 +792,7 @@
       "snippet": "Micron deepens US chipmaking push with $25 billion New York investment Reuters",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026333+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "ee429ebf230680926fb2",
-      "title": "TSMC Texas fab confirmed with $22.6 billion investment ... - eeNews Europe",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZS2ZIWkdvU3VNUmY0TDh6RUlLUGQwQ2FaaE5mbkVTcnJWWnNaLVhwaTVQVkRwMFdoV3haNzczbmpaNHBmU2FXem1UY0tIdXE2MWg5UzFhTWVKWnEzQy1icExFZlkwT2dX?oc=5",
-      "source": "eeNews Europe",
-      "published": "2026-12-17T16:30:26+00:00",
-      "published_ts": 1797525026,
-      "snippet": "TSMC Texas fab confirmed with $22.6 billion investment ... eeNews Europe",
-      "category": "investment",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951330+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174349+00:00",
       "verification": "unverified"
     },
     {
@@ -831,7 +805,7 @@
       "snippet": "Micron Takes 20% Premium Stake in $600 Million Partnership, Sending Wolfspeed Up More Than 30% in Premarket Trading BigGo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026909+00:00",
+      "discovered_at": "2026-12-23T17:27:52.175092+00:00",
       "verification": "unverified"
     },
     {
@@ -844,7 +818,7 @@
       "snippet": "US Semiconductor Investment — Samsung and TSMC Expand ‘Made in USA’ Production The Korea Daily",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997801+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635442+00:00",
       "verification": "unverified"
     },
     {
@@ -857,7 +831,7 @@
       "snippet": "Compound Semiconductor Market Assessment, Competitive Intelligence & Forecasting to 2035 Yahoo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:42.851680+00:00",
+      "discovered_at": "2026-12-23T17:28:01.870977+00:00",
       "verification": "unverified"
     },
     {
@@ -870,7 +844,7 @@
       "snippet": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory The Manila Times",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028570+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234920+00:00",
       "verification": "unverified"
     },
     {
@@ -883,7 +857,20 @@
       "snippet": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan — adds 2nm-and-below logic, HBM base dies, and packaging support Tom's Hardware",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997593+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635520+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "5d6329c78fb490ac51ff",
+      "title": "High Bandwidth Memory (HBM) Market Industry Analysis [2036] - Market Growth Reports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ21CZXZGLTJSSUdQSkJkUkc1ci1ScnJja1FUSUs4VFNleXVZS2Y5RHdYMEJTWVBFbzVZdk1ac1k1TXVJYTlrMy1kNnpzekVia3p6UXZfMFFFLXM5Njh1bF9kZEFBN2g1YnM5eXIySHR1dTh1V2ZxUUVhM2dqRHF2TGJDakc5V3NiSGxzZzFMMU5VMDJS?oc=5",
+      "source": "Market Growth Reports",
+      "published": "2026-12-17T10:48:04+00:00",
+      "published_ts": 1797504484,
+      "snippet": "High Bandwidth Memory (HBM) Market Industry Analysis [2036] Market Growth Reports",
+      "category": "launch",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:54.337760+00:00",
       "verification": "unverified"
     },
     {
@@ -896,7 +883,7 @@
       "snippet": "Navitas Semiconductor Announces $100 Million SiC Capacity Agreement The Globe and Mail",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952291+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453134+00:00",
       "verification": "unverified"
     },
     {
@@ -909,7 +896,7 @@
       "snippet": "Ambiq Micro (NYSE:AMBQ) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053741+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787679+00:00",
       "verification": "unverified"
     },
     {
@@ -922,7 +909,7 @@
       "snippet": "ON Semiconductor (NasdaqGS:ON) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053807+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787734+00:00",
       "verification": "unverified"
     },
     {
@@ -935,7 +922,7 @@
       "snippet": "Applied Materials (NasdaqGS:AMAT) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054085+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788054+00:00",
       "verification": "unverified"
     },
     {
@@ -948,7 +935,7 @@
       "snippet": "KLA (NasdaqGS:KLAC) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054113+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788147+00:00",
       "verification": "unverified"
     },
     {
@@ -961,7 +948,7 @@
       "snippet": "ASML Holding (ENXTAM:ASML) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054200+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788240+00:00",
       "verification": "unverified"
     },
     {
@@ -974,7 +961,20 @@
       "snippet": "NVIDIA (NasdaqGS:NVDA) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054247+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788285+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "a528569a2bfabcb3cf9e",
+      "title": "SolarEdge Technologies (NasdaqGS:SEDG) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjVseC1HZUlIY1VsTlhOX1Z3WWFtN1RiSTF1bHYtVjFFdXZtWmFScE96Rmt6YXF5UWtzTXRpTk9jV0JFcFlzbjg5MjZfclBESmdTTnRMRTl6Q1JwaVhRX1FFZnZvYlJIc0hfa0JWSk92Z2hpeTE1Y3FmMnhqcHFPS1VXcHlPaHN1Y2tVLXAxSU5iQQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-17T08:00:00+00:00",
+      "published_ts": 1797494400,
+      "snippet": "SolarEdge Technologies (NasdaqGS:SEDG) Stock Forecast & Analyst Predictions Simply Wall St",
+      "category": "market",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:58.788357+00:00",
       "verification": "unverified"
     },
     {
@@ -987,7 +987,7 @@
       "snippet": "Samsung commits $133 billion to Texas chip expansion as TSMC, Tesla ramp up competition Korea JoongAng Daily",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997193+00:00",
+      "discovered_at": "2026-12-23T17:27:56.634619+00:00",
       "verification": "unverified"
     },
     {
@@ -1000,7 +1000,7 @@
       "snippet": "Samsung, TSMC pour more money into US investments. Here's why 머니투데이",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952352+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453190+00:00",
       "verification": "unverified"
     },
     {
@@ -1013,7 +1013,7 @@
       "snippet": "US Semiconductor Manufacturing — Samsung & TSMC Pour Billions into Texas The Korea Daily",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.998029+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635879+00:00",
       "verification": "unverified"
     },
     {
@@ -1026,7 +1026,7 @@
       "snippet": "America's chipmaking push: Taiwanese giant TSMC announces $22.6 billion Texas investment - What lies ahead? ET Now",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.998252+00:00",
+      "discovered_at": "2026-12-23T17:27:56.636209+00:00",
       "verification": "unverified"
     },
     {
@@ -1039,7 +1039,7 @@
       "snippet": "Samsung Electronics Expands U.S. Investment in Texas to 181 Trillion Won, Adds Three More Plants 매일경제",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951798+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452323+00:00",
       "verification": "unverified"
     },
     {
@@ -1052,7 +1052,7 @@
       "snippet": "Samsung Expands Texas Chip Investment to $133 Billion, Adding Three 2-Nanometer Fabs Businesskorea",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951301+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451660+00:00",
       "verification": "unverified"
     },
     {
@@ -1065,7 +1065,20 @@
       "snippet": "Samsung Electronics Adds Three 2nm Fabs in Texas, Expanding U.S. Investment to $133 Billion BigGo Finance",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997440+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635007+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "27109c8e2d3cf96c9a4e",
+      "title": "Samsung expands Texas chip bet to $133 billion - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVVHdm16Vk1zdG9XTXBXR1R5bjY5R0hZbENWZ1ZtZ25VeWZ2RTRjZWlsaS0xUjhVdnpWcC15aGhMY2x1V0dLZXZkMjRGS1Q5OXQ2dVhEa2pSOG9jdy1SSG1HSko0dVlQNVg0TkhqNzBmOFBiMHVxR0MtTXNieDBCSjcwN0VsV1c0ZWdIOHRZYW1xWUFVS0luZFkxZHZ6MWc?oc=5",
+      "source": "Korea JoongAng Daily",
+      "published": "2026-12-16T23:48:59+00:00",
+      "published_ts": 1797464939,
+      "snippet": "Samsung expands Texas chip bet to $133 billion Korea JoongAng Daily",
+      "category": "launch",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:52.174629+00:00",
       "verification": "unverified"
     },
     {
@@ -1078,7 +1091,7 @@
       "snippet": "Samsung to add 3 more fabs in Texas, investment increases to $133 bil. The Korea Times",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951397+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451774+00:00",
       "verification": "unverified"
     },
     {
@@ -1091,7 +1104,7 @@
       "snippet": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments The Register",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997249+00:00",
+      "discovered_at": "2026-12-23T17:27:56.634744+00:00",
       "verification": "unverified"
     },
     {
@@ -1104,7 +1117,20 @@
       "snippet": "Samsung lifts Texas chip investment to $133 billion, plans three new fabs StreetInsider",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997538+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635178+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "5bbfed04d8517655f861",
+      "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-16T16:11:00+00:00",
+      "published_ts": 1797437460,
+      "snippet": "Samsung to expand Texas chip investment to $133 billion, add three more plants Reuters",
+      "category": "launch",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:52.174045+00:00",
       "verification": "unverified"
     },
     {
@@ -1117,7 +1143,7 @@
       "snippet": "Samsung lifts Texas chip investment plan to $133 billion with three ne… Rich Picks Daily",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952765+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453814+00:00",
       "verification": "unverified"
     },
     {
@@ -1130,7 +1156,7 @@
       "snippet": "DRAM Spot Prices Fall as Memory Super Cycle May Peak 조선일보",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:41.033493+00:00",
+      "discovered_at": "2026-12-23T17:27:59.832240+00:00",
       "verification": "unverified"
     },
     {
@@ -1143,7 +1169,7 @@
       "snippet": "Samsung boosts Texas chip investment to $133B to build three more 2nm fabs MLQ.ai",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.997974+00:00",
+      "discovered_at": "2026-12-23T17:27:56.635795+00:00",
       "verification": "unverified"
     },
     {
@@ -1156,7 +1182,7 @@
       "snippet": "Samsung ups Texas investment to $133 billion, will build three more chip fabs CNBC",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026161+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173994+00:00",
       "verification": "unverified"
     },
     {
@@ -1169,7 +1195,7 @@
       "snippet": "Apple Announced a Memory Deal With Micron. The Chipmaker’s Stock is Soaring. International Business Times",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.027261+00:00",
+      "discovered_at": "2026-12-23T17:27:52.175534+00:00",
       "verification": "unverified"
     },
     {
@@ -1182,7 +1208,7 @@
       "snippet": "Apple, Micron Expand US Memory Partnership The Tech Buzz",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952518+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453447+00:00",
       "verification": "unverified"
     },
     {
@@ -1195,7 +1221,7 @@
       "snippet": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment ANI News",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.025767+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173423+00:00",
       "verification": "unverified"
     },
     {
@@ -1208,7 +1234,7 @@
       "snippet": "Navitas to co-invest $100 million in X-FAB US SiC manufacturing electronics.economictimes.indiatimes.com",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951022+00:00",
+      "discovered_at": "2026-12-23T17:27:55.451152+00:00",
       "verification": "unverified"
     },
     {
@@ -1221,33 +1247,7 @@
       "snippet": "NXP Semiconductors (NasdaqGS:NXPI) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053696+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "8c5b67d934d0e85c9818",
-      "title": "Soitec (ENXTPA:SOI) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaU9PamtGSzhtTWlqMWU1ODdmZXFuMldQMUI1RU1fQW9PcEhiSHhkYjA0Z3M2N1psX3dIb3l5RDY0aUFiMEZsVXcyUnVBeDRvT056aWFzakItdVdxa1AxZ2RIeXcxY3U0SUtNaWE1d0RJNXJzU3M5LUo4bzRqRV9OZQ?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-12-16T08:00:00+00:00",
-      "published_ts": 1797408000,
-      "snippet": "Soitec (ENXTPA:SOI) Stock Forecast & Analyst Predictions Simply Wall St",
-      "category": "market",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053858+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "69a2af8f701736eda855",
-      "title": "Canadian Solar (NasdaqGS:CSIQ) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX1ROSkxfVWxVeUxRV3hJSWtjV2ZKUmRqNjJaM0xCNlRGUzFBbmdsbXFYVVp5cEJ1X2IyOFdXcURsY3A4VDJlSHB1UW0xZ2ZUYUtoaXFVMUpsOWVYSXdiNFhvdGMwS2VqOG0tUURJRFpRZ1h0MzFvM2ZaZWZld2k5TV9sSUNtd2c?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-12-16T08:00:00+00:00",
-      "published_ts": 1797408000,
-      "snippet": "Canadian Solar (NasdaqGS:CSIQ) Stock Forecast & Analyst Predictions Simply Wall St",
-      "category": "market",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053888+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787603+00:00",
       "verification": "unverified"
     },
     {
@@ -1260,20 +1260,7 @@
       "snippet": "AMD Stock Forecast for 2026, 2027, 2028–2030 and Beyond LiteFinance",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.054320+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "6f6e0d5588a512fce664",
-      "title": "TSMC picks Texas for new US$22.6 billion chip manufacturing complex - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUlUd2xjRDdGT05aNmRDMlVpNl84Sko4U21jY3VoU09XR0VETk9qa2diNDl3WmNCOUxDQV96TDN3UEFnTjNKeEhmcGNXWXZiNXhuUUMyTWFIT2o4ZnBpNXQ0TmdJMmdnQ1I0V2ROR2NJUXZhclRJVmdPRDlYRjRmOUk4b3RTQzJRellrU2xNb1M2UHlhNmlvTFZqWGZlWGx6T05ObA?oc=5",
-      "source": "联合早报",
-      "published": "2026-12-16T06:38:16+00:00",
-      "published_ts": 1797403096,
-      "snippet": "TSMC picks Texas for new US$22.6 billion chip manufacturing complex 联合早报",
-      "category": "launch",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.027104+00:00",
+      "discovered_at": "2026-12-23T17:27:58.788464+00:00",
       "verification": "unverified"
     },
     {
@@ -1286,7 +1273,7 @@
       "snippet": "TSMC to invest $22.6 billion in semiconductor manufacturing campus in Texas BusinessLine",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.025667+00:00",
+      "discovered_at": "2026-12-23T17:27:52.173500+00:00",
       "verification": "unverified"
     },
     {
@@ -1299,7 +1286,20 @@
       "snippet": "DRAM Market Shows Warning Signs as Memory Prices Face Cracks 조선일보",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:41.033431+00:00",
+      "discovered_at": "2026-12-23T17:27:59.832108+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "51104191654989832637",
+      "title": "Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYi1QMWVDYUpCRHF0UmJTazF5NXgwbWJEMWRoT1d0bVpDdlZmZ243Skp0VlNmX1dNNXRRQkpKN0U4MlhDRml6Z2ZoQVFYc0tLdVZSMWVldEJ2eGlnWklJNE1sSkQyQTR1cVlkNG1UN1NsYm92V1pFNDNVQVpiX0JoTTdhRC1md1BKSVNHTDRKYzdPTlA2allNYmZXUnFnTmNRSXROSWFJYi1iVktRbk5PMA?oc=5",
+      "source": "Invezz",
+      "published": "2026-12-15T15:29:25+00:00",
+      "published_ts": 1797348565,
+      "snippet": "Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast Invezz",
+      "category": "market",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:58.786678+00:00",
       "verification": "unverified"
     },
     {
@@ -1312,7 +1312,7 @@
       "snippet": "Navitas commits up to $100 million to X-FAB's Texas silicon carbide fab MLQ.ai",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952654+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453754+00:00",
       "verification": "unverified"
     },
     {
@@ -1325,20 +1325,7 @@
       "snippet": "Navitas Bets $100 Million on Texas SiC Plant to Feed AI Data Center Power Demand BigGo Finance",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951634+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "51104191654989832637",
-      "title": "Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTmhYMmxtMWRiU2NRWU9Zb21sVHRIeTZyckxwcWFIYk9JRnNqQVdZTGphcWd3S0dYV0pMczlHQnhHVEZfQ0s2WUJYeTJITzMxUnFRdTVZUmRBOEZoUHQ3SGpKR201cTA0cjllcHE4WFNfRG51dTlIdGRZOEFMZTdwVGtWQnlteFBoWFNYWHRENXJQOGVuMmpNTlduVDlwTkN2YkE5NzRJR1FLZVp4SkhnMA?oc=5",
-      "source": "Invezz",
-      "published": "2026-12-15T08:00:00+00:00",
-      "published_ts": 1797321600,
-      "snippet": "Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast Invezz",
-      "category": "market",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053150+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452231+00:00",
       "verification": "unverified"
     },
     {
@@ -1351,7 +1338,20 @@
       "snippet": "X-FAB Silicon Foundries (ENXTPA:XFAB) Stock Forecast & Analyst Predictions Simply Wall St",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053664+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787459+00:00",
+      "verification": "unverified"
+    },
+    {
+      "id": "ebefe9153ddcdf721a98",
+      "title": "BE Semiconductor Industries (ENXTAM:BESI) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdWw1a0NRcWZzX0xMZENOSTJWWUhkeFJra0hjcEFSbER2SEVZYTJKU2o0cHJJS1h2RlVKcXJfWTZkSV9faTFMMU02YmZQNmdxUUwtNmJPWVpINlY4bVNDSTNETmxpa3dISnBDX19KckVUYXA1cjI4R3duYWNVSU9kRjlPd002Z0YwVGVMNUdBYlI3Wm5EWmk1VlpnV2pZZw?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-15T08:00:00+00:00",
+      "published_ts": 1797321600,
+      "snippet": "BE Semiconductor Industries (ENXTAM:BESI) Stock Forecast & Analyst Predictions Simply Wall St",
+      "category": "market",
+      "source_type": "industry",
+      "discovered_at": "2026-12-23T17:27:58.787814+00:00",
       "verification": "unverified"
     },
     {
@@ -1364,7 +1364,7 @@
       "snippet": "SK hynix unveils vision for integrated AI memory platform Chosunbiz",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.028393+00:00",
+      "discovered_at": "2026-12-23T17:27:53.234546+00:00",
       "verification": "unverified"
     },
     {
@@ -1377,7 +1377,7 @@
       "snippet": "Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market Business Wire",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.951864+00:00",
+      "discovered_at": "2026-12-23T17:27:55.452419+00:00",
       "verification": "unverified"
     },
     {
@@ -1390,7 +1390,7 @@
       "snippet": "Intel to Open Advanced Packaging Plant in Penang, Malaysia in January 2027; Strengthening Mass Production of AI Semiconductors with EMIB and Foveros｜Semiconductor Geek note",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:36.952594+00:00",
+      "discovered_at": "2026-12-23T17:27:55.453553+00:00",
       "verification": "unverified"
     },
     {
@@ -1403,7 +1403,7 @@
       "snippet": "The AI boom has made memory chips the star of the show; Singapore stakes its role in advanced packaging Singapore Economic Development Board (EDB)",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.027612+00:00",
+      "discovered_at": "2026-12-23T17:27:53.233512+00:00",
       "verification": "unverified"
     },
     {
@@ -1416,7 +1416,7 @@
       "snippet": "Samsung's 16-Layer Vertical Stack vs. SK's Capacitor-Free Design: Next-Gen DRAM Standards Unveiled at IEDM BigGo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:35.027781+00:00",
+      "discovered_at": "2026-12-23T17:27:53.233735+00:00",
       "verification": "unverified"
     },
     {
@@ -1429,7 +1429,7 @@
       "snippet": "AI Demand Could Add $300 to 2027 Cars as DRAM Runs Short shattered.io",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:41.033329+00:00",
+      "discovered_at": "2026-12-23T17:27:59.831948+00:00",
       "verification": "unverified"
     },
     {
@@ -1442,7 +1442,7 @@
       "snippet": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028 TIKR.com",
       "category": "investment",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:37.998137+00:00",
+      "discovered_at": "2026-12-23T17:27:56.636042+00:00",
       "verification": "unverified"
     },
     {
@@ -1455,7 +1455,7 @@
       "snippet": "Six contract terms to negotiate before the next chip allocation Supply Chain Management Review",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:41.033252+00:00",
+      "discovered_at": "2026-12-23T17:27:59.831884+00:00",
       "verification": "unverified"
     },
     {
@@ -1468,7 +1468,7 @@
       "snippet": "UK chip entrepreneur behind Graphcore launches new venture Financial Times",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026063+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174274+00:00",
       "verification": "unverified"
     },
     {
@@ -1481,20 +1481,7 @@
       "snippet": "Japan's Rapidus Launches AI Digital Twin Platform \"DREAM,\" Accelerating Design Support to Pull Forward Mass Production BigGo Finance",
       "category": "launch",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:34.026768+00:00",
-      "verification": "unverified"
-    },
-    {
-      "id": "d7e031a5c5cd6f4e43f7",
-      "title": "Synopsys Stock Price Jumps Nearly 9% as AI Chip Design Demand Drives Record Revenue and Strong Earnings Outlook - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTjR3Y216VXdEbG96aUVlcXpwRmFzN0xjd1Jzc1RIdXNUZ0VUaXdlSU41TnRSekJ1TEk5STZlM2FWelU1b3hLMUdqRnp5Mm1QM2pobnRFeVhUVjQ2WEVicWhXVDQxTTdUUF9VZWRMQWVSb1F4cDlBN1FwZ3VtWGs0aTVnc1F5T19lR1BnSE51MTVPbkpDT3ZhakpXaDJENVpnY1VhSFBRMDN5QzZfT0Z4TnNRR2kxbElTTHlmVTg4ZEU2Mzh4OUdfZFctbGlwb0JBU2lTYWx1RFFrRzR3YlVlMHZwOW54S0x5c3VlMHJQSjFBSHk3QlN3?oc=5",
-      "source": "Kotak Neo",
-      "published": "2026-12-10T08:00:00+00:00",
-      "published_ts": 1796889600,
-      "snippet": "Synopsys Stock Price Jumps Nearly 9% as AI Chip Design Demand Drives Record Revenue and Strong Earnings Outlook Kotak Neo",
-      "category": "market",
-      "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.052775+00:00",
+      "discovered_at": "2026-12-23T17:27:52.174859+00:00",
       "verification": "unverified"
     },
     {
@@ -1507,7 +1494,7 @@
       "snippet": "These Analysts Cut Their Forecasts On Broadcom Following Q4 Results Benzinga",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053014+00:00",
+      "discovered_at": "2026-12-23T17:27:58.786409+00:00",
       "verification": "unverified"
     },
     {
@@ -1520,7 +1507,7 @@
       "snippet": "Broadcom stock surges on higher AI chip forecast: why do analysts see smaller upside? Invezz",
       "category": "market",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053238+00:00",
+      "discovered_at": "2026-12-23T17:27:58.786982+00:00",
       "verification": "unverified"
     },
     {
@@ -1533,7 +1520,7 @@
       "snippet": "Photronics stock plunges 19% as memory chip shortage hits 2027 outlook Invezz",
       "category": "supply",
       "source_type": "industry",
-      "discovered_at": "2026-12-23T10:22:40.053611+00:00",
+      "discovered_at": "2026-12-23T17:27:58.787384+00:00",
       "verification": "unverified"
     }
   ],
